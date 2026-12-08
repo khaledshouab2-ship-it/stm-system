@@ -454,9 +454,18 @@
 
         document.querySelectorAll('a[href="https://wa.me"]').forEach(a => a.href = WA_BASE);
 
+                const urlParams = new URLSearchParams(window.location.search);
+        const targetProg = urlParams.get('p');
+        if (targetProg) {
+            const foundIdx = STM_PRODUCTS.findIndex(item => item.id === targetProg);
+            if (foundIdx !== -1) currentProductIndex = foundIdx;
+        }
+
         renderTabs();
         renderProductPanel();
+        document.getElementById('orderProduct').value = currentProductIndex;
         updateOrderUI();
+
     </script>
 </body>
 </html>
