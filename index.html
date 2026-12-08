@@ -10,17 +10,14 @@
             --secondary: #1e40af;
             --accent: #2563eb;
             --success: #16a34a;
-            --warning: #d97706;
             --bg: #f8fafc;
             --card: #ffffff;
             --text: #1e293b;
             --muted: #64748b;
             --border: #e2e8f0;
         }
-        * { box-sizing: border-box; font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; scroll-behavior: smooth; }
+        * { box-sizing: border-box; font-family: 'Segoe UI', Tahoma, sans-serif; scroll-behavior: smooth; }
         body { margin: 0; background: var(--bg); color: var(--text); line-height: 1.7; }
-        
-        /* Header & Navbar */
         .navbar {
             background: var(--primary); color: #fff; padding: 14px 5%;
             display: flex; justify-content: space-between; align-items: center;
@@ -31,34 +28,25 @@
         .brand-logo {
             background: linear-gradient(135deg, #3b82f6, #1d4ed8); color: #fff;
             font-weight: 900; font-size: 20px; padding: 8px 14px; border-radius: 10px;
-            letter-spacing: 1px;
         }
         .brand-text h1 { margin: 0; font-size: 19px; }
         .brand-text span { font-size: 12px; color: #94a3b8; }
         .nav-links { display: flex; gap: 16px; align-items: center; flex-wrap: wrap; }
-        .nav-links a { color: #e2e8f0; text-decoration: none; font-size: 14px; font-weight: 600; transition: 0.2s; }
-        .nav-links a:hover { color: #60a5fa; }
-        .nav-cta {
-            background: var(--success); color: #fff !important; padding: 8px 16px;
-            border-radius: 8px; font-weight: 700;
-        }
-
-        /* Hero Section */
+        .nav-links a { color: #e2e8f0; text-decoration: none; font-size: 14px; font-weight: 600; }
+        .nav-cta { background: var(--success); color: #fff !important; padding: 8px 16px; border-radius: 8px; }
         .hero {
             background: linear-gradient(135deg, #0f172a 0%, #1e3a8a 100%);
-            color: #fff; padding: 55px 5% 45px; text-align: center;
+            color: #fff; padding: 50px 5% 40px; text-align: center;
         }
         .hero-badge {
-            display: inline-block; background: rgba(59, 130, 246, 0.2); border: 1px solid #60a5fa;
-            color: #bfdbfe; padding: 6px 16px; border-radius: 30px; font-size: 13px; font-weight: 700;
-            margin-bottom: 16px;
+            display: inline-block; background: rgba(59,130,246,0.2); border: 1px solid #60a5fa;
+            color: #bfdbfe; padding: 6px 16px; border-radius: 30px; font-size: 13px; font-weight: 700; margin-bottom: 14px;
         }
-        .hero h2 { font-size: 32px; margin: 0 0 14px; line-height: 1.4; }
-        .hero p { max-width: 760px; margin: 0 auto 24px; color: #cbd5e1; font-size: 16px; }
+        .hero h2 { font-size: 30px; margin: 0 0 12px; }
+        .hero p { max-width: 760px; margin: 0 auto 20px; color: #cbd5e1; font-size: 16px; }
         .dual-offer-banner {
-            max-width: 780px; margin: 0 auto 26px;
-            background: rgba(22, 163, 74, 0.18); border: 1px solid #4ade80;
-            border-radius: 12px; padding: 12px 18px; color: #dcfce7; font-size: 14px; font-weight: 600;
+            max-width: 780px; margin: 0 auto 24px; background: rgba(22,163,74,0.18);
+            border: 1px solid #4ade80; border-radius: 12px; padding: 12px 18px; color: #dcfce7; font-size: 14px;
         }
         .hero-btns { display: flex; justify-content: center; gap: 12px; flex-wrap: wrap; }
         .btn {
@@ -69,129 +57,404 @@
         .btn:hover { transform: translateY(-2px); opacity: 0.95; }
         .btn-primary { background: #3b82f6; color: #fff; }
         .btn-success { background: var(--success); color: #fff; }
-        .btn-outline { background: transparent; border: 2px solid #94a3b8; color: #fff; }
-
-        /* Product Switcher Tabs */
-        .section { padding: 45px 5%; max-width: 1180px; margin: 0 auto; }
-        .section-title { text-align: center; margin-bottom: 30px; }
-        .section-title h3 { font-size: 26px; color: var(--primary); margin: 0 0 8px; }
+        .section { padding: 40px 5%; max-width: 1180px; margin: 0 auto; }
+        .section-title { text-align: center; margin-bottom: 28px; }
+        .section-title h3 { font-size: 25px; color: var(--primary); margin: 0 0 6px; }
         .section-title p { color: var(--muted); margin: 0; font-size: 15px; }
-
-        .product-tabs {
-            display: flex; justify-content: center; gap: 12px; flex-wrap: wrap; margin-bottom: 30px;
-        }
+        .product-tabs { display: flex; justify-content: center; gap: 12px; flex-wrap: wrap; margin-bottom: 26px; }
         .tab-btn {
-            padding: 14px 24px; border-radius: 12px; border: 2px solid var(--border);
-            background: #fff; color: var(--text); font-size: 16px; font-weight: 700;
-            cursor: pointer; transition: 0.2s; display: flex; align-items: center; gap: 8px;
+            padding: 13px 22px; border-radius: 12px; border: 2px solid var(--border);
+            background: #fff; color: var(--text); font-size: 16px; font-weight: 700; cursor: pointer;
         }
-        .tab-btn.active {
-            background: var(--secondary); color: #fff; border-color: var(--secondary);
-            box-shadow: 0 8px 20px rgba(30, 64, 175, 0.25);
-        }
-
-        /* Product Showcase Card */
+        .tab-btn.active { background: var(--secondary); color: #fff; border-color: var(--secondary); }
         .product-panel {
-            background: var(--card); border-radius: 18px; padding: 30px;
+            background: var(--card); border-radius: 18px; padding: 26px;
             box-shadow: 0 10px 30px rgba(0,0,0,0.06); border: 1px solid var(--border);
         }
         .panel-header {
             display: flex; justify-content: space-between; align-items: flex-start;
-            flex-wrap: wrap; gap: 16px; border-bottom: 1px solid var(--border); padding-bottom: 20px; margin-bottom: 24px;
+            flex-wrap: wrap; gap: 14px; border-bottom: 1px solid var(--border); padding-bottom: 18px; margin-bottom: 22px;
         }
-        .panel-header h4 { margin: 0 0 6px; font-size: 24px; color: var(--primary); }
+        .panel-header h4 { margin: 0 0 6px; font-size: 23px; color: var(--primary); }
         .panel-header p { margin: 0; color: var(--muted); max-width: 680px; }
         .trial-badge {
-            background: #fef3c7; color: #92400e; padding: 8px 14px; border-radius: 10px;
+            background: #fef3c7; color: #92400e; padding: 7px 14px; border-radius: 10px;
             font-size: 13px; font-weight: 700; border: 1px solid #fcd34d;
         }
-
-        /* Features Grid */
-        .features-grid {
-            display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-            gap: 18px; margin-bottom: 28px;
-        }
-        .feature-box {
-            background: #f8fafc; border: 1px solid var(--border); border-radius: 14px; padding: 18px;
-        }
-        .feature-icon { font-size: 26px; margin-bottom: 8px; }
+        .features-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(230px, 1fr)); gap: 16px; margin-bottom: 24px; }
+        .feature-box { background: #f8fafc; border: 1px solid var(--border); border-radius: 14px; padding: 16px; }
+        .feature-icon { font-size: 24px; margin-bottom: 6px; }
         .feature-box h5 { margin: 0 0 6px; font-size: 16px; color: var(--primary); }
         .feature-box p { margin: 0; font-size: 13.5px; color: var(--muted); }
-
-        /* Downloads Box */
         .downloads-box {
             background: linear-gradient(135deg, #eff6ff 0%, #f0fdf4 100%);
-            border: 2px dashed #93c5fd; border-radius: 14px; padding: 22px; margin-bottom: 28px;
+            border: 2px dashed #93c5fd; border-radius: 14px; padding: 20px; margin-bottom: 24px;
         }
         .downloads-box h5 { margin: 0 0 6px; font-size: 18px; color: var(--primary); }
-        .downloads-box p { margin: 0 0 16px; font-size: 14px; color: var(--muted); }
-        .dl-buttons { display: grid; grid-template-columns: repeat(auto-fit, minmax(220px, 1fr)); gap: 12px; }
+        .downloads-box p { margin: 0 0 14px; font-size: 14px; color: var(--muted); }
+        .dl-buttons { display: grid; grid-template-columns: repeat(auto-fit, minmax(210px, 1fr)); gap: 12px; }
         .dl-btn {
             display: flex; align-items: center; justify-content: center; gap: 8px;
-            padding: 13px 16px; border-radius: 10px; text-decoration: none;
-            font-weight: 700; font-size: 14px; transition: 0.2s; text-align: center;
+            padding: 12px 14px; border-radius: 10px; text-decoration: none; font-weight: 700; font-size: 14px;
         }
         .dl-exe { background: #1e3a8a; color: #fff; }
         .dl-apk { background: #15803d; color: #fff; }
         .dl-pdf { background: #fff; color: #1e293b; border: 2px solid #cbd5e1; }
-        .dl-btn:hover { transform: translateY(-2px); box-shadow: 0 6px 15px rgba(0,0,0,0.1); }
-
-        /* Pricing & Addons */
-        .pricing-box {
-            background: #f8fafc; border: 1px solid var(--border); border-radius: 14px; padding: 22px;
-        }
-        .price-tag {
-            font-size: 26px; font-weight: 900; color: var(--secondary); margin: 8px 0;
-        }
+        .pricing-box { background: #f8fafc; border: 1px solid var(--border); border-radius: 14px; padding: 20px; }
+        .price-tag { font-size: 25px; font-weight: 900; color: var(--secondary); margin: 6px 0; }
         .price-note {
             display: inline-block; background: #dcfce7; color: #166534;
-            padding: 4px 12px; border-radius: 8px; font-size: 13px; font-weight: 700; margin-bottom: 12px;
+            padding: 4px 12px; border-radius: 8px; font-size: 13px; font-weight: 700; margin-bottom: 10px;
         }
-        .addons-list { display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 12px; margin-top: 14px; }
+        .addons-list { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 12px; margin-top: 12px; }
         .addon-card {
-            background: #fff; border: 1px solid var(--border); border-radius: 10px; padding: 14px;
+            background: #fff; border: 1px solid var(--border); border-radius: 10px; padding: 12px;
             display: flex; justify-content: space-between; align-items: center; gap: 10px;
         }
         .addon-price { font-weight: 800; color: var(--secondary); white-space: nowrap; }
-
-        /* Order & Payment Section */
-        .order-grid {
-            display: grid; grid-template-columns: repeat(auto-fit, minmax(310px, 1fr)); gap: 24px;
-        }
+        .order-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 22px; }
         .card-box {
-            background: #fff; border: 1px solid var(--border); border-radius: 16px; padding: 26px;
+            background: #fff; border: 1px solid var(--border); border-radius: 16px; padding: 24px;
             box-shadow: 0 8px 24px rgba(0,0,0,0.05);
         }
-        .form-group { margin-bottom: 15px; }
+        .form-group { margin-bottom: 14px; }
         .form-group label { display: block; font-weight: 700; font-size: 14px; margin-bottom: 6px; }
         .form-group input, .form-group select {
-            width: 100%; padding: 11px 13px; border: 1px solid #cbd5e1; border-radius: 9px; font-size: 14px;
+            width: 100%; padding: 10px 12px; border: 1px solid #cbd5e1; border-radius: 9px; font-size: 14px;
         }
-        .checkbox-item {
-            display: flex; align-items: center; gap: 8px; margin-bottom: 8px; font-size: 14px; cursor: pointer;
-        }
+        .checkbox-item { display: flex; align-items: center; gap: 8px; margin-bottom: 8px; font-size: 14px; cursor: pointer; }
         .total-bar {
-            background: #eff6ff; border: 1px solid #bfdbfe; padding: 14px; border-radius: 10px;
-            font-size: 18px; font-weight: 800; color: var(--secondary); text-align: center; margin: 16px 0;
+            background: #eff6ff; border: 1px solid #bfdbfe; padding: 13px; border-radius: 10px;
+            font-size: 18px; font-weight: 800; color: var(--secondary); text-align: center; margin: 14px 0;
         }
-        .voda-box {
-            background: #fef2f2; border: 1px solid #fecaca; border-radius: 12px; padding: 16px; margin-bottom: 16px;
-        }
+        .voda-box { background: #fef2f2; border: 1px solid #fecaca; border-radius: 12px; padding: 14px; margin-bottom: 14px; }
         .voda-num {
             display: flex; align-items: center; justify-content: space-between;
             background: #fff; padding: 10px 14px; border-radius: 8px; border: 1px dashed #ef4444;
-            font-size: 20px; font-weight: 900; color: #b91c1c; margin: 10px 0; direction: ltr;
+            font-size: 20px; font-weight: 900; color: #b91c1c; margin: 8px 0; direction: ltr;
         }
-        .copy-btn {
-            background: #dc2626; color: #fff; border: none; padding: 6px 12px; border-radius: 6px;
-            font-size: 13px; font-weight: 700; cursor: pointer;
-        }
-
-        /* Footer */
-        footer {
-            background: var(--primary); color: #cbd5e1; text-align: center; padding: 30px 5%; margin-top: 40px;
-        }
-        footer p { margin: 6px 0; font-size: 14px; }
-
+        .copy-btn { background: #dc2626; color: #fff; border: none; padding: 6px 12px; border-radius: 6px; font-size: 13px; font-weight: 700; cursor: pointer; }
+        footer { background: var(--primary); color: #cbd5e1; text-align: center; padding: 26px 5%; margin-top: 36px; }
+        footer p { margin: 5px 0; font-size: 14px; }
         @media (max-width: 768px) {
-            .hero h2 { font-size: 24px; }
+            .hero h2 { font-size: 23px; }
+            .product-panel { padding: 16px; }
+            .tab-btn { width: 100%; justify-content: center; }
+        }
+    </style>
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="brand">
+            <div class="brand-logo">STM</div>
+            <div class="brand-text">
+                <h1>STM للبرمجيات</h1>
+                <span>نظم إدارة المنشآت الذكية v2.0</span>
+            </div>
+        </div>
+        <div class="nav-links">
+            <a href="#products">البرامج والتحميل</a>
+            <a href="#order">الباقات والطلب</a>
+            <a href="https://wa.me" target="_blank" class="nav-cta">💬 تواصل واتساب</a>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <span class="hero-badge">🛡 ترخيص مدى الحياة • بدون إنترنت • حماية رقمية ببصمة الجهاز</span>
+        <h2>منظومات STM الذكية لإدارة السناتر التعليمية والمحلات التجارية</h2>
+        <p>حلول برمجية متكاملة تعمل بكفاءة فائقة بدون الحاجة إلى إنترنت، مع قاعدة بيانات مشفرة وحماية رقمية ذكية مخصصة لجهازك.</p>
+        <div class="dual-offer-banner">
+            🎁 عرض العمل المزدوج الحصري: احصل على <strong>نسخة الكمبيوتر (Windows) + نسخة الهاتف (Android)</strong> معاً بنفس سعر النسخة الواحدة — مع إمكانية تشغيل كل منهما كبرنامج مستقل أو المزامنة الفورية بينهما عبر واتساب!
+        </div>
+        <div class="hero-btns">
+            <a href="#products" class="btn btn-primary">📥 حمّل النسخة التجريبية المجانية (15 يوماً)</a>
+            <a href="#order" class="btn btn-success">📋 اطلب نسختك الدائمة الآن</a>
+        </div>
+    </header>
+
+    <section class="section" id="products">
+        <div class="section-title">
+            <h3>اختر المنظومة المناسبة لنشاطك</h3>
+            <p>جرّب النسخة الكاملة مجاناً لمدة 15 يوماً على الكمبيوتر أو الهاتف قبل الشراء</p>
+        </div>
+        <div class="product-tabs" id="productTabs"></div>
+        <div class="product-panel" id="productPanel"></div>
+    </section>
+
+    <section class="section" id="order">
+        <div class="section-title">
+            <h3>طلب الشراء وتأكيد التفعيل الدائم</h3>
+            <p>سجّل بياناتك وسيتم إرسال طلبك مباشرة عبر واتساب لإصدار سريال التفعيل الفوري</p>
+        </div>
+
+        <div class="order-grid">
+            <div class="card-box">
+                <h4 style="margin-top:0; color:var(--primary);">📋 نموذج حجز وطلب ترخيص STM</h4>
+                <div class="form-group">
+                    <label>البرنامج المطلوب *</label>
+                    <select id="orderProduct" onchange="updateOrderUI()"></select>
+                </div>
+                <div class="form-group">
+                    <label>الاسم بالكامل *</label>
+                    <input type="text" id="clientName" placeholder="مثال: أ. محمد أحمد">
+                </div>
+                <div class="form-group">
+                    <label>اسم المنشأة (السنتر / المحل) والمحافظة *</label>
+                    <input type="text" id="clientOrg" placeholder="مثال: سنتر النور - القاهرة">
+                </div>
+                <div class="form-group">
+                    <label>رقم الهاتف (واتساب) *</label>
+                    <input type="tel" id="clientPhone" placeholder="010xxxxxxxx">
+                </div>
+
+                <div class="form-group" id="centerAddonsGroup">
+                    <label>خدمات اختيارية لمنظومة السناتر:</label>
+                    <label class="checkbox-item">
+                        <input type="checkbox" class="addon-chk" value="2500" data-name="ملء بيانات الحضور والغياب" onchange="calcTotal()">
+                        ملء البيانات الأساسية (قسم الحضور والغياب) (+2,500 ج.م)
+                    </label>
+                    <label class="checkbox-item">
+                        <input type="checkbox" class="addon-chk" value="2500" data-name="ملء بيانات الشئون المالية" onchange="calcTotal()">
+                        ملء البيانات الأساسية (قسم الشئون المالية) (+2,500 ج.م)
+                    </label>
+                    <label class="checkbox-item">
+                        <input type="checkbox" class="addon-chk" value="10000" data-name="تنسيق وإدارة واستضافة الامتحانات أونلاين" onchange="calcTotal()">
+                        تنسيق وإدارة واستضافة الامتحانات أونلاين (+10,000 ج.م)
+                    </label>
+                </div>
+
+                <div class="form-group">
+                    <label>طريقة الدفع المفضلة *</label>
+                    <select id="paymentMethod">
+                        <option value="تحويل فودافون كاش / إنستاباي">📱 تحويل إلكتروني (فودافون كاش / إنستاباي)</option>
+                        <option value="تعاقد واستلام مباشر">🤝 تعاقد واستلام مباشر</option>
+                    </select>
+                </div>
+
+                <div class="total-bar" id="totalDisplay">إجمالي الاستثمار: 35,000 ج.م</div>
+
+                <button class="btn btn-success" style="width:100%;" onclick="sendWhatsAppOrder()">
+                    ✅ تأكيد الطلب وإرساله عبر واتساب
+                </button>
+            </div>
+
+            <div class="card-box">
+                <h4 style="margin-top:0; color:var(--primary);">💳 خطوات التفعيل السريع والدفع الآمن</h4>
+                <div class="voda-box">
+                    <strong>📱 التحويل السريع (فودافون كاش / إنستاباي):</strong>
+                    <div class="voda-num">
+                        <span>01000009721</span>
+                        <button class="copy-btn" onclick="copyNumber()">📋 نسخ الرقم</button>
+                    </div>
+                    <small style="color:#7f1d1d;">بعد التحويل، أرسل صورة الإيصال مع <strong>معرّف الجهاز (DEV-XXXXXX)</strong> الظاهر في شاشة البرنامج ليصلك سريال التفعيل الدائم فوراً.</small>
+                </div>
+
+                <div style="background:#f8fafc; border:1px solid var(--border); border-radius:12px; padding:16px;">
+                    <strong>🔐 ماذا تحصل عليه عند التفعيل؟</strong>
+                    <ul style="padding-right:20px; margin:10px 0 0; font-size:14px; color:var(--text);">
+                        <li>ترخيص دائم مدى الحياة بدون أي اشتراكات شهرية أو سنوية.</li>
+                        <li>تفعيل مزدوج لنسخة الكمبيوتر (Windows) ونسخة الهاتف (Android) معاً أو بشكل مستقل.</li>
+                        <li>دعم فني مباشر وتحديثات مستمرة من <strong>م. خالد شعيب</strong>.</li>
+                        <li>عقد ترخيص رسمي وكتيب تشغيل مصور بصيغة PDF.</li>
+                    </ul>
+                    <hr style="border:none; border-top:1px solid var(--border); margin:14px 0;">
+                    <p style="margin:0 0 10px; font-weight:700;">للاستفسارات المباشرة وطلب عروض الأسعار:</p>
+                    <a href="https://wa.me" target="_blank" class="btn btn-primary" style="width:100%;">
+                        📞 تواصل مباشرة: 01000009721
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <p><strong>STM للبرمجيات ونظم إدارة المنشآت الذكية</strong> — تطوير: م. خالد شعيب</p>
+        <p>📞 00201000009721 | 💬 WhatsApp: 01000009721 | ✉ khaledshouab2@gmail.com</p>
+        <p style="font-size:12px; color:#94a3b8;">جميع الحقوق محفوظة © 2026 شركة STM للبرمجيات</p>
+    </footer>
+    <script>
+        const DL_BASE = ['https:/', 'github.com', 'khaledshouab2-ship-it', 'stm-system', 'releases', 'download', 'v2.0'].join('/');
+        const WA_BASE = ['https:/', 'wa.me', '201000009721'].join('/');
+
+        const STM_PRODUCTS = [
+            {
+                id: 'center',
+                tabName: '🎓 منظومة إدارة السناتر (STM Center v2.0)',
+                title: 'منظومة STM المتكاملة لإدارة السناتر التعليمية v2.0',
+                desc: 'نظام إدارة شامل يجمع بين الحضور والغياب الذكي، الشؤون المالية المحمية، والامتحانات الإلكترونية الذكية — يعمل بدون إنترنت على الكمبيوتر والهاتف.',
+                exeFile: 'STM.Center.v2.0.exe',
+                apkFile: 'STM.Center.v2.0_1_1.0.apk',
+                pdfFile: 'STM_Center_User_Guide_v4.pdf',
+                basePrice: 35000,
+                priceText: '35,000 جنيه مصري (تدفع مرة واحدة مدى الحياة)',
+                hasAddons: true,
+                features: [
+                    { icon: '📊', title: 'الحضور والغياب الذكي', text: 'تسجيل دخول الطلاب في ثوانٍ بالأكواد، فرز فوري للغياب، وتقارير التزام دقيقة لكل مجموعة.' },
+                    { icon: '💰', title: 'الشؤون المالية المحمية', text: 'إدارة الإيرادات والاشتراكات والمصروفات مع فصل صلاحيات الموظفين عن الإدارة العليا.' },
+                    { icon: '📝', title: 'نظام الامتحانات الذكي', text: 'إدارة الامتحانات، التصحيح الآلي الفوري، واستخراج كشوف الدرجات والغائبين بضغطة زر.' },
+                    { icon: '🔄', title: 'العمل المزدوج والمزامنة', text: 'نسخة الكمبيوتر + نسخة الهاتف معاً بسعر واحد، مع مزامنة فورية للبيانات عبر واتساب.' }
+                ]
+            },
+            {
+                id: 'pos',
+                tabName: '🛒 برنامج الفوترة والمخازن (STM POS v2.0)',
+                title: 'برنامج STM POS الاحترافي للفوترة والمخازن والحسابات v2.0',
+                desc: 'نظام كاشير ومبيعات ومخازن متكامل للمحلات والشركات — سريع، دقيق، ويعمل بدون إنترنت على الكمبيوتر وهواتف الأندرويد.',
+                exeFile: 'STM_POS_v2.0.exe',
+                apkFile: 'STM.POS.v2.0_1_1.0.apk',
+                pdfFile: 'STM_POS_User_Guide-v3.pdf',
+                basePrice: 0,
+                priceText: 'اطلب عرض السعر / خصم الإطلاق عبر واتساب',
+                hasAddons: false,
+                features: [
+                    { icon: '🧾', title: 'فوترة سريعة ودقيقة', text: 'إصدار فواتير البيع والشراء والمرتجعات في ثوانٍ مع دعم طباعة الإيصالات والتقارير.' },
+                    { icon: '📦', title: 'رقابة صارمة على المخزون', text: 'تتبع لحظي للكميات، تنبيهات النواقص، وجرد شامل يمنع العجز أو التلاعب.' },
+                    { icon: '🔐', title: 'حماية وصلاحيات مشفرة', text: 'قفل شاشة سريع، فصل صلاحيات الكاشير عن المدير، وحماية قاعدة البيانات ببصمة الجهاز.' },
+                    { icon: '📱', title: 'كمبيوتر + هاتف بسعر واحد', text: 'أدر محلك من الكاشير أو من هاتفك في أي مكان مع مزامنة البيانات بضغطة زر.' }
+                ]
+            }
+        ];
+
+        let currentProductIndex = 0;
+
+        function renderTabs() {
+            const tabsEl = document.getElementById('productTabs');
+            const selectEl = document.getElementById('orderProduct');
+            tabsEl.innerHTML = '';
+            selectEl.innerHTML = '';
+
+            STM_PRODUCTS.forEach((p, idx) => {
+                const btn = document.createElement('button');
+                btn.className = 'tab-btn' + (idx === currentProductIndex ? ' active' : '');
+                btn.textContent = p.tabName;
+                btn.onclick = () => { currentProductIndex = idx; renderTabs(); renderProductPanel(); };
+                tabsEl.appendChild(btn);
+
+                const opt = document.createElement('option');
+                opt.value = idx;
+                opt.textContent = p.tabName;
+                selectEl.appendChild(opt);
+            });
+        }
+
+        function renderProductPanel() {
+            const p = STM_PRODUCTS[currentProductIndex];
+            const panel = document.getElementById('productPanel');
+            const featuresHtml = p.features.map(f => `
+                <div class="feature-box">
+                    <div class="feature-icon">${f.icon}</div>
+                    <h5>${f.title}</h5>
+                    <p>${f.text}</p>
+                </div>
+            `).join('');
+
+            const addonsHtml = p.hasAddons ? `
+                <div style="margin-top:14px; font-weight:700; font-size:14px;">خدمات اختيارية إضافية لمنظومة السناتر:</div>
+                <div class="addons-list">
+                    <div class="addon-card"><span>📥 ملء بيانات الحضور والغياب</span><span class="addon-price">2,500 ج.م</span></div>
+                    <div class="addon-card"><span>💳 ملء بيانات الشؤون المالية</span><span class="addon-price">2,500 ج.م</span></div>
+                    <div class="addon-card"><span>🌐 تنسيق واستضافة الامتحانات أونلاين</span><span class="addon-price">10,000 ج.م</span></div>
+                </div>
+            ` : '';
+
+            panel.innerHTML = `
+                <div class="panel-header">
+                    <div>
+                        <h4>${p.title}</h4>
+                        <p>${p.desc}</p>
+                    </div>
+                    <span class="trial-badge">🎁 تجربة مجانية 15 يوماً</span>
+                </div>
+                <div class="features-grid">${featuresHtml}</div>
+                <div class="downloads-box">
+                    <h5>📥 تحميل النسخة التجريبية المجانية ودليل التشغيل (${p.tabName})</h5>
+                    <p>حمّل النسخة المناسبة لجهازك وابدأ التجربة فوراً بدون إنترنت:</p>
+                    <div class="dl-buttons">
+                        <a href="${DL_BASE}/${p.exeFile}" class="dl-btn dl-exe">💻 تحميل نسخة الكمبيوتر (Windows)</a>
+                        <a href="${DL_BASE}/${p.apkFile}" class="dl-btn dl-apk">📱 تحميل تطبيق الهاتف (Android APK)</a>
+                        <a href="${DL_BASE}/${p.pdfFile}" target="_blank" class="dl-btn dl-pdf">📖 تحميل دليل التشغيل (PDF)</a>
+                    </div>
+                </div>
+                <div class="pricing-box">
+                    <div style="font-weight:700; color:var(--muted);">باقة الترخيص الدائم:</div>
+                    <div class="price-tag">${p.priceText}</div>
+                    <div class="price-note">✔ يشمل نسخة الكمبيوتر + نسخة الهاتف معاً (أو أيهما كبرنامج مستقل)</div>
+                    ${addonsHtml}
+                </div>
+            `;
+        }
+
+        function updateOrderUI() {
+            const idx = parseInt(document.getElementById('orderProduct').value, 10);
+            const p = STM_PRODUCTS[idx];
+            document.getElementById('centerAddonsGroup').style.display = p.hasAddons ? 'block' : 'none';
+            calcTotal();
+        }
+
+        function calcTotal() {
+            const idx = parseInt(document.getElementById('orderProduct').value, 10);
+            const p = STM_PRODUCTS[idx];
+            const totalEl = document.getElementById('totalDisplay');
+
+            if (p.basePrice === 0) {
+                totalEl.textContent = 'السعر: اطلب عرض السعر / خصم الإطلاق عبر واتساب';
+                return 0;
+            }
+            let total = p.basePrice;
+            document.querySelectorAll('.addon-chk:checked').forEach(chk => {
+                total += parseInt(chk.value, 10);
+            });
+            totalEl.textContent = 'إجمالي الاستثمار: ' + total.toLocaleString('ar-EG') + ' ج.م';
+            return total;
+        }
+
+        function copyNumber() {
+            navigator.clipboard.writeText('01000009721').then(() => {
+                alert('تم نسخ رقم فودافون كاش / إنستاباي: 01000009721');
+            });
+        }
+
+        function sendWhatsAppOrder() {
+            const idx = parseInt(document.getElementById('orderProduct').value, 10);
+            const p = STM_PRODUCTS[idx];
+            const name = document.getElementById('clientName').value.trim();
+            const org = document.getElementById('clientOrg').value.trim();
+            const phone = document.getElementById('clientPhone').value.trim();
+            const pay = document.getElementById('paymentMethod').value;
+
+            if (!name || !org || !phone) {
+                alert('يرجى إدخال الاسم واسم المنشأة ورقم الهاتف أولاً.');
+                return;
+            }
+
+            let addonsText = '';
+            if (p.hasAddons) {
+                const selected = [];
+                document.querySelectorAll('.addon-chk:checked').forEach(chk => selected.push(chk.dataset.name));
+                addonsText = selected.length ? `\n• الخدمات الإضافية: ${selected.join(' + ')}` : '\n• الخدمات الإضافية: بدون';
+            }
+
+            const total = calcTotal();
+            const totalText = total > 0 ? `${total.toLocaleString('ar-EG')} ج.م` : 'طلب عرض سعر / خصم الإطلاق';
+
+            const msg = encodeURIComponent(
+                `السلام عليكم م. خالد، أرغب في طلب ترخيص من STM للبرمجيات:\n` +
+                `• البرنامج: ${p.tabName}\n` +
+                `• الاسم: ${name}\n` +
+                `• المنشأة: ${org}\n` +
+                `• الهاتف: ${phone}${addonsText}\n` +
+                `• طريقة الدفع: ${pay}\n` +
+                `• الإجمالي: ${totalText}`
+            );
+            window.open(`${WA_BASE}?text=${msg}`, '_blank');
+        }
+
+        document.querySelectorAll('a[href="https://wa.me"]').forEach(a => a.href = WA_BASE);
+
+        renderTabs();
+        renderProductPanel();
+        updateOrderUI();
+    </script>
+</body>
+</html>
