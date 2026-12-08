@@ -329,7 +329,8 @@
                 const btn = document.createElement('button');
                 btn.className = 'tab-btn' + (idx === currentProductIndex ? ' active' : '');
                 btn.textContent = p.tabName;
-                btn.onclick = () => { currentProductIndex = idx; renderTabs(); renderProductPanel(); };
+                btn.onclick = () => { currentProductIndex = idx; renderTabs(); renderProductPanel(); document.getElementById('orderProduct').value = idx; updateOrderUI(); };
+
                 tabsEl.appendChild(btn);
 
                 const opt = document.createElement('option');
